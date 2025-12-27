@@ -1,0 +1,15 @@
+{
+    "name": "booking-workspace",
+    "private": true,
+    "workspaces": [
+        "apps/*"
+    ],
+    "scripts": {
+        "dev": "concurrently --kill-others -n \"HOST,CALENDAR,DETAILS,WORKFLOW\" -c \"bgBlue.bold,bgGreen.bold,bgMagenta.bold,bgYellow.bold\" \"npm run dev -w host\" \"npm run dev -w calendar-remote\" \"npm run dev -w details-remote\" \"npm run dev -w workflow-remote\"",
+        "preview": "concurrently --kill-others -n \"HOST,CALENDAR,DETAILS,WORKFLOW\" -c \"bgBlue.bold,bgGreen.bold,bgMagenta.bold,bgYellow.bold\" \"npm run preview -w host\" \"npm run preview -w calendar-remote\" \"npm run preview -w details-remote\" \"npm run preview -w workflow-remote\"",
+        "build": "npm run build --workspaces"
+    },
+    "devDependencies": {
+        "concurrently": "^9.1.0"
+    }
+}
