@@ -8,8 +8,8 @@ export default defineConfig({
         federation({
             name: 'host',
             remotes: {
-                calendar_app: 'http://localhost:5001/assets/remoteEntry.js',
-                details_app: 'http://localhost:5002/assets/remoteEntry.js'
+                calendar_app: '/calendar-remote/assets/remoteEntry.js',
+                details_app: '/details-remote/assets/remoteEntry.js'
             },
             shared: ['react', 'react-dom', '@mui/material', 'lucide-react']
         })

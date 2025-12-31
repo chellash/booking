@@ -1,4 +1,5 @@
 import React from 'react';
+import '../index.css';
 import { Box, Typography, TextField, Chip, useTheme } from '@mui/material';
 import { Calendar, Search } from 'lucide-react';
 import { PLATFORMS } from '../constants';

@@ -1,4 +1,5 @@
 import React from 'react';
+import '../index.css';
 import { Paper, Grid, Typography, useTheme } from '@mui/material';
 import { MOCK_ORDERS } from '../constants';
 

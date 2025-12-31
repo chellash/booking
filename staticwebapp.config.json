@@ -1,0 +1,15 @@
+{
+    "navigationFallback": {
+        "rewrite": "/index.html",
+        "exclude": [
+            "/calendar-remote/*",
+            "/details-remote/*",
+            "/workflow-remote/*"
+        ]
+    },
+    "mimeTypes": {
+        ".js": "text/javascript",
+        ".css": "text/css",
+        ".json": "application/json"
+    }
+}

@@ -1,4 +1,5 @@
 import React from 'react';
+import '../index.css';
 import { Paper, Box, Typography, IconButton, Button, useTheme } from '@mui/material';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { PLATFORMS } from '../constants';

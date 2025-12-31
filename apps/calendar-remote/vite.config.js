@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react';
 import federation from '@originjs/vite-plugin-federation';
 
 export default defineConfig({
+    base: '/calendar-remote/',
     plugins: [
         react(),
         federation({
@@ -18,7 +19,10 @@ export default defineConfig({
         })
     ],
     build: {
-        target: 'esnext'
+        modulePreload: false,
+        target: 'esnext',
+        minify: false,
+        cssCodeSplit: false
     },
     preview: {
         port: 5001,
